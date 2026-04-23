@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
-import { Shield, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
+import Logo from './Logo';
 
 export default function Navbar() {
   const navLinks = [
@@ -17,12 +18,7 @@ export default function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 glass"
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <Shield className="w-8 h-8 text-primary-cyan" />
-          <span className="text-xl font-bold tracking-tighter text-text-primary uppercase">
-            Guardian <span className="text-primary-blue">AI</span>
-          </span>
-        </div>
+        <Logo />
 
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
